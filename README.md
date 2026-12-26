@@ -1,16 +1,21 @@
-## Hi there 👋
+# Khaled Sewillam
 
-<!--
-**khaled-sewillam/khaled-sewillam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Medical student at Suez University, Egypt. I build AI tools and create content, and I am active in student organizations.
 
-Here are some ideas to get you started:
+## Roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SCOME GA** — SMSA-Suez (IFMSA local committee)
+- **Presentation Committee** — Enactus Suez
+- Previously **PR&FR** (Public Relations and Fundraising) — Enactus Suez
+
+## What I work on
+
+- Building AI tools and interactive pages that help people get things done
+- Content creation, including short-form storytelling channels
+- Student projects through Sewillam Labs
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/khaled-sewillam
+- Instagram: ( https://www.instagram.com/kh___sw?evlk=ZTV1NTU3OWJzOXA= )
+- Organization: Sewillam Labs
