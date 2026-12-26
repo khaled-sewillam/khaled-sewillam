@@ -18,4 +18,4 @@ Medical student at Suez University, Egypt. I build AI tools and create content, 
 
 - LinkedIn: https://www.linkedin.com/in/khaled-sewillam
 - Instagram: https://www.instagram.com/khaled.sewillam
-- Organization: Sewillam Labs
+- Organization: [Sewillam Labs](https://github.com/sewillam-labs)
